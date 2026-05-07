@@ -1,0 +1,13 @@
+
+venv/
+env/
+Baranets_M2/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.vscode/
+
+Thumbs.db
+.DS_Store
